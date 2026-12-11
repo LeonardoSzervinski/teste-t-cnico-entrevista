@@ -1,0 +1,45 @@
+body { margin: 0; font: 14px/1.4 Arial, sans-serif; background: #f4f6f8; color: #263238; }
+header { background: #3f6db3; color: #fff; padding: 14px 24px; font-size: 18px; }
+header a { float: right; color: #fff; font-size: 14px; }
+main { padding: 20px 24px; }
+
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 20px; }
+.card { padding: 14px; border-radius: 4px; color: #fff; }
+.card b { display: block; font-size: 28px; }
+.card.borda { background: #fff; color: inherit; border-top: 5px solid; }
+
+form.filtros { display: flex; gap: 16px; align-items: end; margin-bottom: 20px; }
+label { display: flex; flex-direction: column; gap: 4px; font-weight: bold; }
+select, input, button { padding: 8px; font-size: 14px; }
+
+table { width: 100%; border-collapse: collapse; background: #fff; margin-bottom: 24px; }
+th { background: #eceff1; }
+th, td { padding: 8px 10px; border-bottom: 1px solid #eceff1; text-align: left; }
+
+.grade th, .grade td { border: 1px solid #fff; padding: 6px; text-align: center; }
+.grade .cliente { text-align: left; color: #1e88e5; font-weight: bold; background: #fff; }
+.grade .nome { text-align: left; background: #fafafa; min-width: 220px; }
+.grade .risco .nome, .grade .perdido .nome { box-shadow: inset 4px 0 0 #e0675c; }
+.cel { color: #fff; font-weight: bold; min-width: 70px; }
+.cel form { display: block; }
+.cel button { padding: 1px 4px; margin-top: 2px; font-size: 10px; cursor: pointer; }
+.cel button.desfazer { border: 0; background: none; color: inherit; font-weight: normal; text-decoration: underline; opacity: 0.85; }
+
+.lado { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 20px; align-items: start; }
+.lado > div:first-child { overflow-x: auto; }
+.box { background: #fff; padding: 12px; border-radius: 4px; }
+.legenda span { display: inline-block; margin-right: 14px; }
+.legenda i { display: inline-block; width: 12px; height: 12px; margin-right: 4px; vertical-align: middle; }
+
+.barra { height: 10px; min-width: 120px; background: #eceff1; border-radius: 5px; overflow: hidden; }
+.barra i { display: block; height: 100%; }
+.tag { padding: 2px 8px; border-radius: 10px; font-size: 12px; color: #fff; }
+
+/* Cores do sistema atual */
+.paga, .em-dia, .ok { background: #9ccc65; }
+.aguardando, .atencao, .parcial { background: #f2c94c; }
+.guia-pendente, .pendente { background: #f2994a; }
+.vencida, .risco, .baixo { background: #e0675c; }
+.futura { background: #eceff1; color: #90a4ae; }
+.perdido { background: #455a64; }
+.grade tr.risco, .grade tr.perdido, .grade tr.em-dia, .grade tr.atencao { background: none; }
